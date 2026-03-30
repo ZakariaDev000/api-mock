@@ -1,0 +1,25 @@
+{
+  "name": "api-mock",
+  "version": "1.0.0",
+  "description": "Fake REST API server from a simple JSON config file",
+  "main": "dist/index.js",
+  "bin": {
+    "api-mock": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mock",
+    "api",
+    "rest",
+    "fake",
+    "server"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^6.0.2"
+  }
+}
